@@ -434,28 +434,6 @@ valorant
 whatsapp
 wireframe
 
-# Finn's projects and places
-caterlog
-cotypist
-galewright
-infineon
-iserv
-jev
-kvn
-körbecke
-lütke
-möhnesee
-narf
-openclaw
-rotoscope
-silvercat
-soest
-storyblok
-szillus
-tabtype
-thrustline
-vorssaint
-
 # German school words
 abschlusszeugnis
 altersgrenze
@@ -803,7 +781,7 @@ nft
 nfts
 testnet
 
-# German (privacy, Szillus site, school)
+# German vocabulary
 abkanttechnik
 absaugtechnik
 arnsberg
@@ -824,7 +802,7 @@ schlosserei
 verifizierung
 wiebelsheidestraße
 
-# More from Finn's typing
+# Additional software and services
 autoclicker
 cliclick
 cordis
